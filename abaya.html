@@ -1,0 +1,173 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegant Abaya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo" id="logoText">Elegant Abaya</div>
+
+    <nav>
+     <a href="index.html">🏠 </a>
+      <a href="#home" id="navHome">Home</a>
+      <a href="#collection" id="navCollection">Collection</a>
+      <a href="#about" id="navAbout">About</a>
+      <a href="#contact" id="navContact">Contact</a>
+    </nav>
+
+    <button class="lang-btn" onclick="toggleLanguage()" id="langButton">العربية</button>
+  </header>
+
+  <section class="hero" id="home">
+    <h1 id="brandName">Elegant Abaya</h1>
+    <p id="description">Luxury abayas with elegant details and premium quality.</p>
+    <a href="#collection" class="hero-btn" id="heroButton">Shop Collection</a>
+  </section>
+
+  <section class="collection" id="collection">
+    <h2 id="collectionTitle">Our Collection</h2>
+
+    <div class="products">
+
+      <div class="card">
+        <img src="abaya1.jpg" alt="Luxury Abaya" />
+        <h3 id="abayaName1">Luxury Abaya</h3>
+        <p class="price" id="price1">Price: 1800 EGP</p>
+        <a class="order-btn"
+           href="https://wa.me/201000000000?text=Hello%20I%20want%20to%20order%20the%20Luxury%20Abaya"
+           target="_blank"
+           id="order1">
+          Order Now
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="abaya2.jpg" alt="Colored Abaya" />
+        <h3 id="abayaName2">Colored Abaya</h3>
+        <p class="price" id="price2">Price: 2500 EGP</p>
+        <a class="order-btn"
+           href="https://wa.me/201000000000?text=Hello%20I%20want%20to%20order%20the%20Colored%20Abaya"
+           target="_blank"
+           id="order2">
+          Order Now
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 id="aboutTitle">About Us</h2>
+    <p id="aboutText">
+      We offer elegant and modern abayas with premium fabrics, beautiful finishing,
+      and comfortable designs for every occasion.
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 id="contactTitle">Contact Us</h2>
+
+    <div class="contact-box">
+      <p><strong id="phoneLabel">Phone:</strong> +20 1550158708</p>
+      <p><strong id="instagramLabel">instagram:</strong> @rmabaya_2468</p>
+
+      <a class="instagram-btn" href="https://www.instagram.com/rmabaya_2468" target="_blank" id="instagramButton">
+        Open instagram
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p id="footerText">&copy; 2026 Elegant Abaya. All rights reserved.</p>
+  </footer>
+
+  <script>
+    let isArabic = false;
+
+    function toggleLanguage() {
+      isArabic = !isArabic;
+
+      if (isArabic) {
+        document.documentElement.lang = "ar";
+        document.body.dir = "rtl";
+
+        document.getElementById("langButton").textContent = "English";
+
+        document.getElementById("logoText").textContent = "عبايات أنيقة";
+        document.getElementById("brandName").textContent = "عبايات أنيقة";
+        document.getElementById("description").textContent = "عبايات فاخرة بتصاميم أنيقة وجودة عالية.";
+
+        document.getElementById("navHome").textContent = "الرئيسية";
+        document.getElementById("navCollection").textContent = "المجموعة";
+        document.getElementById("navAbout").textContent = "من نحن";
+        document.getElementById("navContact").textContent = "تواصل";
+
+        document.getElementById("heroButton").textContent = "تسوقي الآن";
+        document.getElementById("collectionTitle").textContent = "مجموعتنا";
+
+        document.getElementById("abayaName1").textContent = "عباية فاخرة";
+        document.getElementById("price1").textContent = "السعر: 1800 جنيه";
+        document.getElementById("order1").textContent = "اطلبي الآن";
+
+        document.getElementById("abayaName2").textContent = "عباية ملونة";
+        document.getElementById("price2").textContent = "السعر: 2500 جنيه";
+        document.getElementById("order2").textContent = "اطلبي الآن";
+
+        document.getElementById("aboutTitle").textContent = "من نحن";
+        document.getElementById("aboutText").textContent =
+          "نقدم عبايات أنيقة وعصرية بخامات فاخرة وتشطيبات مميزة وتصاميم مريحة لكل المناسبات.";
+
+        document.getElementById("contactTitle").textContent = "تواصلي معنا";
+        document.getElementById("phoneLabel").textContent = "الهاتف:";
+        document.getElementById("telegramLabel").textContent = "تيليجرام:";
+        document.getElementById("telegramButton").textContent = "فتح تيليجرام";
+
+        document.getElementById("footerText").textContent =
+          "© 2026 عبايات أنيقة. جميع الحقوق محفوظة.";
+      } else {
+        document.documentElement.lang = "en";
+        document.body.dir = "ltr";
+
+        document.getElementById("langButton").textContent = "العربية";
+
+        document.getElementById("logoText").textContent = "Elegant Abaya";
+        document.getElementById("brandName").textContent = "Elegant Abaya";
+        document.getElementById("description").textContent =
+          "Luxury abayas with elegant details and premium quality.";
+
+        document.getElementById("navHome").textContent = "Home";
+        document.getElementById("navCollection").textContent = "Collection";
+        document.getElementById("navAbout").textContent = "About";
+        document.getElementById("navContact").textContent = "Contact";
+
+        document.getElementById("heroButton").textContent = "Shop Collection";
+        document.getElementById("collectionTitle").textContent = "Our Collection";
+
+        document.getElementById("abayaName1").textContent = "Luxury Abaya";
+        document.getElementById("price1").textContent = "Price: 1800 EGP";
+        document.getElementById("order1").textContent = "Order Now";
+
+        document.getElementById("abayaName2").textContent = "Colored Abaya";
+        document.getElementById("price2").textContent = "Price: 2500 EGP";
+        document.getElementById("order2").textContent = "Order Now";
+
+        document.getElementById("aboutTitle").textContent = "About Us";
+        document.getElementById("aboutText").textContent =
+          "We offer elegant and modern abayas with premium fabrics, beautiful finishing, and comfortable designs for every occasion.";
+
+        document.getElementById("contactTitle").textContent = "Contact Us";
+        document.getElementById("phoneLabel").textContent = "Phone:";
+        document.getElementById("instagramLabel").textContent = "instagram:";
+        document.getElementById("instagramButton").textContent = "Open instagram";
+
+        document.getElementById("footerText").textContent =
+          "© 2026 Elegant Abaya. All rights reserved.";
+      }
+    }
+  </script>
+</body>
+</html>
